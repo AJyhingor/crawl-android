@@ -14,8 +14,7 @@ jobs:
       - name: Unzip project
         run: |
           mkdir crawl
-          unzip -o ./*.zip -d crawl
-          ls crawl
+          unzip -o ./crawl-android_2.zip -d crawl
 
       - uses: actions/setup-java@v4
         with:
